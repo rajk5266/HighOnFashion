@@ -1,23 +1,45 @@
-import { config as loadEnv } from "dotenv";
 import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { ListObjectsV2Command, S3Client } from "@aws-sdk/client-s3";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const IMAGE_PREFIX = "product/";
 const CATALOGUE_PATH = path.join(ROOT, "src/data/catalogue.json");
 const OUTPUT_PATH = path.join(ROOT, "src/data/products.json");
 const CMS_PATH = path.join(ROOT, "local-cms/data/products.json");
+const DEFAULT_PUBLIC_BASE = "https://static.highonfashion.in";
 
-loadEnv({ path: path.join(ROOT, "local-cms/.env") });
-loadEnv({ path: path.join(ROOT, ".env") });
+async function loadLocalEnvFiles() {
+  for (const rel of ["local-cms/.env", ".env"]) {
+    try {
+      const text = await fs.readFile(path.join(ROOT, rel), "utf8");
+      for (const line of text.split("\n")) {
+        const trimmed = line.trim();
+        if (!trimmed || trimmed.startsWith("#")) continue;
+        const eq = trimmed.indexOf("=");
+        if (eq === -1) continue;
+        const key = trimmed.slice(0, eq).trim();
+        if (!key || process.env[key] !== undefined) continue;
+        let value = trimmed.slice(eq + 1).trim();
+        if (
+          (value.startsWith('"') && value.endsWith('"')) ||
+          (value.startsWith("'") && value.endsWith("'"))
+        ) {
+          value = value.slice(1, -1);
+        }
+        process.env[key] = value;
+      }
+    } catch {
+      // optional local env files
+    }
+  }
+}
 
 function publicBase() {
   return (
     process.env.PUBLIC_IMAGE_BASE_URL ||
     process.env.R2_PUBLIC_DOMAIN ||
-    ""
+    DEFAULT_PUBLIC_BASE
   ).replace(/\/$/, "");
 }
 
@@ -67,6 +89,14 @@ async function listR2ProductKeys() {
     return [];
   }
 
+  let S3Client;
+  let ListObjectsV2Command;
+  try {
+    ({ S3Client, ListObjectsV2Command } = await import("@aws-sdk/client-s3"));
+  } catch {
+    return [];
+  }
+
   const s3 = new S3Client({
     region: "auto",
     endpoint: `https://${process.env.R2_ACCOUNT_ID}.r2.cloudflarestorage.com`,
@@ -76,23 +106,26 @@ async function listR2ProductKeys() {
     },
   });
 
-  const keys = [];
-  let token;
-  do {
-    const response = await s3.send(
-      new ListObjectsV2Command({
-        Bucket: process.env.R2_BUCKET_NAME,
-        Prefix: IMAGE_PREFIX,
-        ContinuationToken: token,
-      }),
-    );
-    for (const object of response.Contents || []) {
-      if (object.Key && !object.Key.endsWith("/")) keys.push(object.Key);
-    }
-    token = response.IsTruncated ? response.NextContinuationToken : undefined;
-  } while (token);
-
-  return keys;
+  try {
+    const keys = [];
+    let token;
+    do {
+      const response = await s3.send(
+        new ListObjectsV2Command({
+          Bucket: process.env.R2_BUCKET_NAME,
+          Prefix: IMAGE_PREFIX,
+          ContinuationToken: token,
+        }),
+      );
+      for (const object of response.Contents || []) {
+        if (object.Key && !object.Key.endsWith("/")) keys.push(object.Key);
+      }
+      token = response.IsTruncated ? response.NextContinuationToken : undefined;
+    } while (token);
+    return keys;
+  } finally {
+    s3.destroy();
+  }
 }
 
 function sortProductKeys(keys) {
@@ -131,6 +164,8 @@ function imagesForProduct(product, r2Keys) {
 }
 
 export async function generateProductCatalogue({ logger } = {}) {
+  await loadLocalEnvFiles();
+
   const fromCatalogue = await readJsonArray(CATALOGUE_PATH);
   const fromCms = await readJsonArray(CMS_PATH);
   const source = fromCatalogue ?? fromCms ?? [];
@@ -140,6 +175,10 @@ export async function generateProductCatalogue({ logger } = {}) {
     r2Keys = await listR2ProductKeys();
     if (r2Keys.length) {
       logger?.info?.(`Fetched ${r2Keys.length} image URLs from product/`);
+    } else {
+      logger?.info?.(
+        `Using catalogue image paths with base ${publicBase()}`,
+      );
     }
   } catch (error) {
     logger?.warn?.(
