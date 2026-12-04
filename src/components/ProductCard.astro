@@ -1,7 +1,6 @@
 ---
 // src/components/ProductCard.astro
 import { imageUrl } from "../utils/image";
-import { publicUrl } from "../utils/publicUrl";
 
 const {
   id,
@@ -20,9 +19,6 @@ const finalImage = imageUrl(image);
 
 // Generate 350px WebP thumbnail on the fly via wsrv.nl (~20-30KB)
 const thumbnailUrl = `https://wsrv.nl/?url=${encodeURIComponent(finalImage)}&w=350&q=75&output=webp`;
-
-// Snipcart crawler must hit the HTTPS product page for this id/price.
-const itemUrl = publicUrl(`/product/${slug}`, Astro.url, Astro.request);
 ---
 
 <article
@@ -57,19 +53,14 @@ const itemUrl = publicUrl(`/product/${slug}`, Astro.url, Astro.request);
       </p>
     </div>
   </a>
-  <!-- SNIPCART BUTTON -->
-<div class="p-4 pt-0">
-  <button
-    type="button"
-    class="snipcart-add-item w-full bg-black text-white text-xs font-bold uppercase tracking-wider py-2.5 px-4 rounded-lg hover:bg-neutral-800 active:scale-95 transition"
-    data-item-id={id}
-    data-item-name={title}
-    data-item-price={price}
-    data-item-image={finalImage}
-    data-item-url={itemUrl}
-  >
-    Add to Cart
-  </button>
-</div>
 
+  <!-- VIEW PRODUCT LINK -->
+  <div class="p-4 pt-0">
+    <a
+      href={`/product/${slug}`}
+      class="block text-center w-full bg-black text-white text-xs font-bold uppercase tracking-wider py-2.5 px-4 rounded-lg hover:bg-neutral-800 active:scale-95 transition"
+    >
+      View Product
+    </a>
+  </div>
 </article>
