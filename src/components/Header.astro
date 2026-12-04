@@ -3,7 +3,6 @@ import { Image as AstroImage } from "astro:assets";
 import logo_light from "../assets/HOF_Light.png";
 import logo_white_light from "../assets/HOF_Light_white.png";
 import logo from "../assets/HOF_Color.png";
-import HeaderAuth from "./HeaderAuth.astro";
 
 const isHome = Astro.url.pathname === "/";
 ---
@@ -36,7 +35,6 @@ const isHome = Astro.url.pathname === "/";
   <nav
     class="hidden md:flex gap-8 text-sm tracking-widest uppercase text-black"
   >
-    <a href="/about" class="hover:underline underline-offset-4">About</a>
     <a href="/collections" class="hover:underline underline-offset-4"
       >Collection</a
     >
@@ -47,7 +45,6 @@ const isHome = Astro.url.pathname === "/";
   </nav>
 
   <div class="hidden md:flex items-center gap-6">
-    <HeaderAuth />
     <a
       href="/contact"
       class="text-sm tracking-widest uppercase
@@ -59,20 +56,6 @@ const isHome = Astro.url.pathname === "/";
   </div>
 
   <div class="flex items-center gap-2 md:hidden">
-    <button
-      class="snipcart-checkout flex items-center p-2 text-black hover:text-gold transition-colors cursor-pointer"
-      aria-label="Open shopping cart"
-    >
-      <div class="relative">
-        <i class="fa-solid fa-bag-shopping text-xl"></i>
-        <!-- <span
-          class="snipcart-total-items absolute -top-2 -right-2 bg-gold text-forest text-[10px] font-bold w-4.5 h-4.5 rounded-full flex items-center justify-center border border-white shadow-sm"
-        >
-          0
-        </span> -->
-      </div>
-    </button>
-
     <button
       id="menu-btn"
       class="text-black text-3xl focus:outline-none p-2 animate-fade-in"
@@ -101,7 +84,6 @@ const isHome = Astro.url.pathname === "/";
     </button>
 
     <nav class="flex flex-col gap-10">
-      <a href="/about" class="text-3xl font-light mobile-link">About</a>
       <a href="/collections" class="text-3xl font-light mobile-link"
         >Collections</a
       >
@@ -112,13 +94,6 @@ const isHome = Astro.url.pathname === "/";
     </nav>
 
     <div class="mt-auto flex flex-col gap-6 w-full">
-      <!-- Mobile Auth & Cart Info -->
-      <div
-        class="flex justify-center py-4 border-t border-b border-neutral-100"
-      >
-        <HeaderAuth />
-      </div>
-
       <a
         href="/contact"
         class="border border-black px-8 py-4 w-full text-center text-sm font-bold mobile-link"

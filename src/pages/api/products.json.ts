@@ -16,7 +16,7 @@ export const GET: APIRoute = async ({ url }) => {
     filtered = filtered.filter((p) => p.category === category);
   }
   if (size) {
-    filtered = filtered.filter((p) => p.taggedSize === size);
+    filtered = filtered.filter((p) => p.size === size);
   }
   if (brand) {
     filtered = filtered.filter((p) => p.brand === brand);

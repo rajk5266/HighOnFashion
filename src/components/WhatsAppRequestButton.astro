@@ -1,0 +1,33 @@
+---
+import { imageUrl } from "../utils/image";
+
+interface Props {
+  product: {
+    id: string;
+    title: string;
+    images?: { main?: string };
+  };
+}
+
+const { product } = Astro.props;
+const image = imageUrl(product.images?.main);
+const whatsappNumber = "917972499311";
+const message = [
+  "Hi, I'd like more info on this product.",
+  "",
+  `ID: ${product.id}`,
+  `Title: ${product.title}`,
+  "",
+  image,
+].join("\n");
+const href = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+---
+
+<a
+  href={href}
+  target="_blank"
+  rel="noopener noreferrer"
+  class="inline-flex w-full items-center justify-center gap-2 py-3 bg-neutral-900 text-white font-medium text-xs uppercase tracking-widest hover:bg-gold hover:text-forest transition-colors duration-300 rounded-md shadow-sm cursor-pointer"
+>
+  Request more info on WhatsApp
+</a>

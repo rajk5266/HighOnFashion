@@ -27,7 +27,7 @@ const { products = [], initialLimit = 4 } = Astro.props;
               data-product-card
               data-collection={product.collectionId || ""}
               data-category={product.category || ""}
-              data-size={product.taggedSize || ""}
+              data-size={product.size || ""}
               data-style={
                 Array.isArray(product.style)
                   ? product.style.join(",")

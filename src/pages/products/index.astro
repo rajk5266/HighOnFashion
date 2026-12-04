@@ -8,9 +8,9 @@ import { products } from "../../data/products";
 
 // Safely extract filter lists with fallbacks
 const categories = products ? [...new Set(products.map((p) => p.category).filter(Boolean))] : [];
-const sizes = products ? [...new Set(products.map((p) => p.taggedSize).filter(Boolean))] : [];
-const styles = products ? [...new Set(products.flatMap((p) => p.style || []).filter(Boolean))] : [];
-const brands = products ? [...new Set(products.map((p) => p.brand).filter(Boolean))] : [];
+const sizes = products ? [...new Set(products.map((p) => p.size).filter(Boolean))] : [];
+const styles = [];
+const brands = [];
 ---
 
 <Layout title="Products" description="Explore our featured thrift products">

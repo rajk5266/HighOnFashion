@@ -2,7 +2,7 @@
 import Layout from "../../layouts/Layout.astro";
 import { products } from "../../data/products";
 import { imageUrl } from "../../utils/image";
-import AddToCartButton from "../../components/AddToCartButton.astro";
+import WhatsAppRequestButton from "../../components/WhatsAppRequestButton.astro";
 
 export function getStaticPaths() {
   return products.map((product) => ({
@@ -17,8 +17,10 @@ export function getStaticPaths() {
 
 const { product } = Astro.props;
 
-const galleryImages = product.images.gallery || [];
-const flawImages = product.images.flaws || [];
+const galleryImages = [
+  product.images.main,
+  ...(product.images.additional || []),
+].filter(Boolean);
 ---
 
 <Layout title={product.title} description={product.title}>
@@ -123,78 +125,25 @@ const flawImages = product.images.flaws || [];
         </p>
 
         <p class="text-neutral-600 mb-6 leading-relaxed text-sm sm:text-base">
-          {product.condition.description}
+          {product.condition}
         </p>
 
-        <!-- SPECS TABLE -->
         <div class="space-y-2.5 text-sm border-y border-neutral-200 py-5 mb-6">
           <p class="flex justify-between sm:justify-start gap-4">
             <strong class="text-neutral-900 font-semibold w-24">Size:</strong>
-            <span class="text-neutral-600 font-medium">{product.taggedSize}</span>
+            <span class="text-neutral-600 font-medium">{product.size}</span>
           </p>
-
           <p class="flex justify-between sm:justify-start gap-4">
-            <strong class="text-neutral-900 font-semibold w-24">Fits Like:</strong>
-            <span class="text-neutral-600 font-medium">{product.fitsLike}</span>
+            <strong class="text-neutral-900 font-semibold w-24">Category:</strong>
+            <span class="text-neutral-600 font-medium">{product.category}</span>
           </p>
-
           <p class="flex justify-between sm:justify-start gap-4">
-            <strong class="text-neutral-900 font-semibold w-24">Brand:</strong>
-            <span class="text-neutral-600 font-medium">{product.brand}</span>
+            <strong class="text-neutral-900 font-semibold w-24">Gender:</strong>
+            <span class="text-neutral-600 font-medium">{product.gender}</span>
           </p>
         </div>
 
-        <!-- MEASUREMENTS -->
-        {
-          product.measurements && (
-            <div class="mb-8">
-              <h2 class="font-bold text-xs uppercase tracking-wider mb-3 text-neutral-900">Measurements</h2>
-
-              <ul class="text-sm text-neutral-600 space-y-1.5 bg-neutral-50 p-4 rounded-xl border border-neutral-200/60">
-                {product.measurements.pitToPitInches && (
-                  <li>• Pit to Pit: <span class="font-semibold text-neutral-800">{product.measurements.pitToPitInches}"</span></li>
-                )}
-                {product.measurements.lengthInches && (
-                  <li>• Length: <span class="font-semibold text-neutral-800">{product.measurements.lengthInches}"</span></li>
-                )}
-                {product.measurements.strapLengthInches && (
-                  <li>• Strap Length: <span class="font-semibold text-neutral-800">{product.measurements.strapLengthInches}"</span></li>
-                )}
-              </ul>
-            </div>
-          )
-        }
-
-        <!-- FLAWS SECTION -->
-        {
-          flawImages.length > 0 && (
-            <div class="mb-8">
-              <h2 class="font-bold text-xs uppercase tracking-wider mb-3 text-neutral-900">Flaw Details</h2>
-
-              <div class="grid grid-cols-3 gap-3">
-                {flawImages.map((image) => {
-                  const fullUrl = imageUrl(image);
-                  const thumbUrl = `https://wsrv.nl/?url=${encodeURIComponent(fullUrl)}&w=300&q=80&output=webp`;
-
-                  return (
-                    <div class="relative aspect-square overflow-hidden rounded-lg bg-neutral-100 border border-neutral-200 cursor-pointer">
-                      <img
-                        src={thumbUrl}
-                        alt="Product flaw detail"
-                        class="w-full h-full object-cover detail-lightbox-trigger"
-                        loading="lazy"
-                        data-full-img={fullUrl}
-                        data-title="Flaw Detail"
-                      />
-                    </div>
-                  );
-                })}
-              </div>
-            </div>
-          )
-        }
-
-        <AddToCartButton product={product} />
+        <WhatsAppRequestButton product={product} />
       </div>
     </div>
   </div>

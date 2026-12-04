@@ -1,0 +1,229 @@
+[
+  {
+    "id": "gothic-black-purple-lace-up-corset-bell-sleeve-top",
+    "title": "Gothic Black & Purple Lace-Up Corset Bell-Sleeve Top",
+    "slug": "gothic-black-purple-lace-up-corset-bell-sleeve-top",
+    "price": 149,
+    "collectionId": "lucid-purple",
+    "size": "M",
+    "category": "tops",
+    "gender": "women",
+    "condition": "Good",
+    "images": {
+      "main": "/product/gothic-black-purple-lace-up-corset-bell-sleeve-top-main.webp",
+      "additional": [
+        "/product/gothic-black-purple-lace-up-corset-bell-sleeve-top-1.webp"
+      ]
+    }
+  },
+  {
+    "id": "top-009",
+    "title": "Beige Textured Viscose V-Neck Camisole",
+    "slug": "beige-textured-viscose-v-neck-camisole-top009",
+    "price": 699,
+    "collectionId": "afterglow-orange",
+    "size": "M",
+    "category": "tops",
+    "gender": "women",
+    "condition": "Clean textured woven viscose fabric with a breathable, flowy drape in a warm neutral beige tone. Thin straps and V-neckline intact with no stains, pulls, or loose seams.",
+    "images": {
+      "main": "/product/beige-vneck-camisole-front.webp",
+      "additional": [
+        "/product/beige-vneck-camisole-texture-detail.webp"
+      ]
+    }
+  },
+  {
+    "id": "ts-005",
+    "title": "Abstract Art Print White Crewneck Tee",
+    "slug": "abstract-art-print-white-crewneck-tee-ts005",
+    "price": 99,
+    "collectionId": "afterglow-orange",
+    "size": "M",
+    "category": "tshirt",
+    "gender": "women",
+    "condition": "Clean white fabric with intact abstract artwork graphic featuring glitter accent details. No visible stains, holes, or fading.",
+    "images": {
+      "main": "/product/abstract-art-print-white-crewneck-tee-ts005.webp",
+      "additional": []
+    }
+  },
+  {
+    "id": "top-011",
+    "title": "Vintage Gold Embroidered Beaded Corset Bustier Top",
+    "slug": "vintage-gold-embroidered-beaded-corset-bustier-top-top011",
+    "price": 1499,
+    "collectionId": "lucid-purple",
+    "size": "S",
+    "category": "tops",
+    "gender": "women",
+    "condition": "Intricate metallic antique gold leaf embroidery over black base with bugle bead detailing on double shoulder straps and scalloped hem. Center back zipper works smoothly; minor loose thread ends along scalloped hem.",
+    "images": {
+      "main": "/product/gold-embroidered-corset-front.webp",
+      "additional": [
+        "/product/gold-corset-back.webp",
+        "/product/gold-corset-hem-strap-detail.webp"
+      ]
+    }
+  },
+  {
+    "id": "top-010",
+    "title": "Crimson Abstract Wave Print Wrap Blouse",
+    "slug": "crimson-abstract-wave-print-wrap-blouse-top010",
+    "price": 899,
+    "collectionId": "lucid-purple",
+    "size": "M",
+    "category": "tops",
+    "gender": "women",
+    "condition": "Lustrous satiny chiffon finish featuring a vibrant crimson red and black wavy digital pattern. Side tie string detail, black inner lining, and V-neckline intact with no snags, stains, or loose seams.",
+    "images": {
+      "main": "/product/crimson-wave-blouse-front.webp",
+      "additional": [
+        "/product/crimson-wave-blouse-front-detail.webp",
+        "/product/crimson-wave-blouse-pattern-detail.webp"
+      ]
+    }
+  },
+  {
+    "id": "dr-001",
+    "title": "Bohemian Paisley Mandala Print Tunic Dress",
+    "slug": "bohemian-paisley-mandala-print-tunic-dress-dr001",
+    "price": 999,
+    "collectionId": "lucid-purple",
+    "size": "M",
+    "category": "tops",
+    "gender": "women",
+    "condition": "Lightweight rayon-cotton blend featuring vibrant paisley and geometric mandala prints with a teal ornamental border hem. Crisp colors with no stains, pulls, or fabric tears.",
+    "images": {
+      "main": "/product/boho-tunic-dress-print-front.webp",
+      "additional": [
+        "/product/boho-tunic-dress-print-detail.webp"
+      ]
+    }
+  },
+  {
+    "id": "top-004",
+    "title": "Floral Printed Noodle Strap Camisole Top",
+    "slug": "floral-printed-noodle-strap-camisole-top-top004",
+    "price": 99,
+    "collectionId": "lucid-purple",
+    "size": "M",
+    "category": "tops",
+    "gender": "women",
+    "condition": "Clean fabric with crisp floral printing, sturdy straps, and no visible wear.",
+    "images": {
+      "main": "/product/floral-printed-noodle-strap-camisole-top-top004.webp",
+      "additional": []
+    }
+  },
+  {
+    "id": "top-005",
+    "title": "Navy Blue Sheer Floral Lace Long-Sleeve Top",
+    "slug": "navy-blue-sheer-floral-lace-long-sleeve-top-top005",
+    "price": 149,
+    "collectionId": "lucid-purple",
+    "size": "M",
+    "category": "tops",
+    "gender": "women",
+    "condition": "Intricate metallic-finish navy lace with full elasticity intact. No snagging, tears, or loose threads.",
+    "images": {
+      "main": "/product/navy-lace-top-front.webp",
+      "additional": [
+        "/product/navy-lace-top-back.webp",
+        "/product/navy-lace-top-back.webp"
+      ]
+    }
+  },
+  {
+    "id": "top-006",
+    "title": "Vintage Pink Floral Chiffon Peplum Blouse",
+    "slug": "vintage-pink-floral-chiffon-peplum-blouse-top006",
+    "price": 149,
+    "collectionId": "lucid-purple",
+    "size": "M",
+    "category": "tops",
+    "gender": "women",
+    "condition": "Lightweight sheer floral chiffon with built-in inner lining. Elastic smocked hem and split neck tie details are intact with no tears, pulls, or staining.",
+    "images": {
+      "main": "/product/pink-floral-blouse-front.webp",
+      "additional": []
+    }
+  },
+  {
+    "id": "top-007",
+    "title": "White Sleeveless Eyelet Crochet Lace Top",
+    "slug": "white-sleeveless-eyelet-crochet-lace-top-top007",
+    "price": 99,
+    "collectionId": "lucid-purple",
+    "size": "M",
+    "category": "tops",
+    "gender": "women",
+    "condition": "Intricate circular eyelet crochet overlay with clean inner lining. Back button closure intact with zero discoloration, pulls, or loose threads.",
+    "images": {
+      "main": "/product/white-crochet-top-front.webp",
+      "additional": []
+    }
+  },
+  {
+    "id": "hd-002",
+    "title": "Pastel Yellow Heavyweight Pullover Hoodie",
+    "slug": "pastel-yellow-heavyweight-pullover-hoodie-hd002",
+    "price": 299,
+    "collectionId": "pulse-green",
+    "size": "L",
+    "category": "sweatshirt",
+    "gender": "unisex",
+    "condition": "Clean pastel yellow fabric, crisp ribbed cuffs and hem, sturdy drawstrings, and a spotless kangaroo pocket.",
+    "images": {
+      "main": "/product/pastel-yellow-heavyweight-pullover-hoodie-hd002.webp",
+      "additional": []
+    }
+  },
+  {
+    "id": "jk-001",
+    "title": "Embellished Geometric Trim Denim Jacket",
+    "slug": "embellished-geometric-trim-denim-jacket-jk001",
+    "price": 399,
+    "collectionId": "astral-blue",
+    "size": "M",
+    "category": "jacket",
+    "gender": "women",
+    "condition": "Medium-wash denim with intricate beaded geometric trim along the shoulder yoke, chest pocket flap, and hem. All buttons and embellishments intact.",
+    "images": {
+      "main": "/product/embellished-geometric-trim-denim-jacket-jk001.webp",
+      "additional": []
+    }
+  },
+  {
+    "id": "jk-002",
+    "title": "Light Wash Hooded Chambray Utility Jacket",
+    "slug": "light-wash-hooded-chambray-utility-jacket-jk002",
+    "price": 299,
+    "collectionId": "astral-blue",
+    "size": "14",
+    "category": "jacket",
+    "gender": "women",
+    "condition": "Soft lightweight denim fabric with clean snap buttons, working front zipper, drawstring hem, and an attached hood. No visible stains or tears.",
+    "images": {
+      "main": "/product/light-chambray-jacket-front.webp",
+      "additional": []
+    }
+  },
+  {
+    "id": "pt-002",
+    "title": "Vintage Earth Brown Corduroy Trousers",
+    "slug": "vintage-earth-brown-corduroy-trousers-pt002",
+    "price": 199,
+    "collectionId": "astral-blue",
+    "size": "W32",
+    "category": "jeans",
+    "gender": "unisex",
+    "condition": "Rich earth-brown corduroy fabric with natural, gentle knee wear/fading consistent with authentic vintage character. Waistband lining and hardware intact.",
+    "images": {
+      "main": "/product/brown-corduroy-pants-front.webp",
+      "additional": [
+        "/product/brown-corduroy-pants-back.webp"
+      ]
+    }
+  }
+]

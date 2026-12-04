@@ -24,3 +24,7 @@ leak-test.env
 
 # jetbrains setting folder
 .idea/
+
+# Local product catalogue CMS (admin app + R2 credentials)
+local-cms/
+local-cms/.env

@@ -5,6 +5,7 @@ import partytown from '@astrojs/partytown';
 import vercel from '@astrojs/vercel'; 
 
 import sitemap from "@astrojs/sitemap";
+import productCatalogue from "./src/integrations/product-catalogue.js";
 
 // https://astro.build/config
 export default defineConfig({
@@ -39,5 +40,6 @@ export default defineConfig({
       },
     }),
     sitemap(),
+    productCatalogue(),
   ],
 });
