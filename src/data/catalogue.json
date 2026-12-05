@@ -1,5 +1,148 @@
 [
   {
+    "id": "warm-tan-faux-suede-cropped-trucker-jacket",
+    "title": "Warm Tan Faux Suede Cropped Trucker Jacket",
+    "slug": "warm-tan-faux-suede-cropped-trucker-jacket",
+    "price": 249,
+    "collectionId": "afterglow-orange",
+    "size": "M",
+    "category": "tops",
+    "gender": "women",
+    "condition": "Good",
+    "images": {
+      "main": "/product/warm-tan-faux-suede-cropped-trucker-jacket-main.webp",
+      "additional": []
+    }
+  },
+  {
+    "id": "stradivarius-sage-olive-four-pocket-cotton-utility-jacket",
+    "title": "Stradivarius Sage Olive Four-Pocket Cotton Utility Jacket",
+    "slug": "stradivarius-sage-olive-four-pocket-cotton-utility-jacket",
+    "price": 299,
+    "collectionId": "pulse-green",
+    "size": "XL",
+    "category": "jacket",
+    "gender": "women",
+    "condition": "Superb",
+    "images": {
+      "main": "/product/stradivarius-sage-olive-four-pocket-cotton-utility-jacket-main.webp",
+      "additional": []
+    }
+  },
+  {
+    "id": "zara-woman-olive-side-lace-up-military-utility-shacket",
+    "title": "Zara Woman Olive Side Lace-Up Military Utility Shacket",
+    "slug": "zara-woman-olive-side-lace-up-military-utility-shacket",
+    "price": 299,
+    "collectionId": "pulse-green",
+    "size": "XL",
+    "category": "jacket",
+    "gender": "women",
+    "condition": "Superb",
+    "images": {
+      "main": "/product/zara-woman-olive-side-lace-up-military-utility-shacket-main.webp",
+      "additional": [
+        "/product/zara-woman-olive-side-lace-up-military-utility-shacket-1.webp"
+      ]
+    }
+  },
+  {
+    "id": "olive-m-65-multi-pocket-military-utility-vest",
+    "title": "Olive M-65 Multi-Pocket Military Utility Vest",
+    "slug": "olive-m-65-multi-pocket-military-utility-vest",
+    "price": 199,
+    "collectionId": "pulse-green",
+    "size": "L",
+    "category": "jacket",
+    "gender": "women",
+    "condition": "Superb",
+    "images": {
+      "main": "/product/olive-m-65-multi-pocket-military-utility-vest-main.webp",
+      "additional": [
+        "/product/olive-m-65-multi-pocket-military-utility-vest-1.webp"
+      ]
+    }
+  },
+  {
+    "id": "y2k-metallic-foil-leopard-cowl-neck-tunic-top",
+    "title": "Y2K Metallic Foil Leopard Cowl-Neck Tunic Top",
+    "slug": "y2k-metallic-foil-leopard-cowl-neck-tunic-top",
+    "price": 149,
+    "collectionId": "lucid-purple",
+    "size": "M",
+    "category": "tops",
+    "gender": "women",
+    "condition": "Superb",
+    "images": {
+      "main": "/product/y2k-metallic-foil-leopard-cowl-neck-tunic-top-main.webp",
+      "additional": []
+    }
+  },
+  {
+    "id": "ditsy-floral-print-sleeveless-surplice-maxi-dress",
+    "title": "Ditsy Floral Print Sleeveless Surplice Maxi Dress",
+    "slug": "ditsy-floral-print-sleeveless-surplice-maxi-dress",
+    "price": 199,
+    "collectionId": "afterglow-orange",
+    "size": "XL",
+    "category": "dress",
+    "gender": "women",
+    "condition": "Superb",
+    "images": {
+      "main": "/product/ditsy-floral-print-sleeveless-surplice-maxi-dress-main.webp",
+      "additional": [
+        "/product/ditsy-floral-print-sleeveless-surplice-maxi-dress-1.webp"
+      ]
+    }
+  },
+  {
+    "id": "emerald-green-burnout-animal-print-ruched-v-neck-blouse",
+    "title": "Emerald Green Burnout Animal Print Ruched V-Neck Blouse",
+    "slug": "emerald-green-burnout-animal-print-ruched-v-neck-blouse",
+    "price": 149,
+    "collectionId": "afterglow-orange",
+    "size": "XS",
+    "category": "tops",
+    "gender": "women",
+    "condition": "Good",
+    "images": {
+      "main": "/product/emerald-green-burnout-animal-print-ruched-v-neck-blouse-main.webp",
+      "additional": []
+    }
+  },
+  {
+    "id": "olive-green-crushed-silk-lace-trim-boho-blouse",
+    "title": "Olive Green Crushed Silk Lace-Trim Boho Blouse",
+    "slug": "olive-green-crushed-silk-lace-trim-boho-blouse",
+    "price": 149,
+    "collectionId": "pulse-green",
+    "size": "L",
+    "category": "tops",
+    "gender": "women",
+    "condition": "Good",
+    "images": {
+      "main": "/product/olive-green-crushed-silk-lace-trim-boho-blouse-main.webp",
+      "additional": []
+    }
+  },
+  {
+    "id": "mod-retro-black-white-geometric-maze-tunic-dress",
+    "title": "Mod Retro Black & White Geometric Maze Tunic Dress",
+    "slug": "mod-retro-black-white-geometric-maze-tunic-dress",
+    "price": 99,
+    "collectionId": "pulse-green",
+    "size": "M",
+    "category": "tops",
+    "gender": "women",
+    "condition": "Good",
+    "images": {
+      "main": "/product/mod-retro-black-white-geometric-maze-tunic-dress-main.webp",
+      "additional": [
+        "/product/mod-retro-black-white-geometric-maze-tunic-dress-1.webp"
+      ]
+    }
+  },
+  {
     "id": "gothic-black-purple-lace-up-corset-bell-sleeve-top",
     "title": "Gothic Black & Purple Lace-Up Corset Bell-Sleeve Top",
     "slug": "gothic-black-purple-lace-up-corset-bell-sleeve-top",
@@ -20,7 +163,7 @@
     "id": "top-009",
     "title": "Beige Textured Viscose V-Neck Camisole",
     "slug": "beige-textured-viscose-v-neck-camisole-top009",
-    "price": 699,
+    "price": 99,
     "collectionId": "afterglow-orange",
     "size": "M",
     "category": "tops",
@@ -52,7 +195,7 @@
     "id": "top-011",
     "title": "Vintage Gold Embroidered Beaded Corset Bustier Top",
     "slug": "vintage-gold-embroidered-beaded-corset-bustier-top-top011",
-    "price": 1499,
+    "price": 399,
     "collectionId": "lucid-purple",
     "size": "S",
     "category": "tops",
@@ -70,7 +213,7 @@
     "id": "top-010",
     "title": "Crimson Abstract Wave Print Wrap Blouse",
     "slug": "crimson-abstract-wave-print-wrap-blouse-top010",
-    "price": 899,
+    "price": 299,
     "collectionId": "lucid-purple",
     "size": "M",
     "category": "tops",
@@ -88,7 +231,7 @@
     "id": "dr-001",
     "title": "Bohemian Paisley Mandala Print Tunic Dress",
     "slug": "bohemian-paisley-mandala-print-tunic-dress-dr001",
-    "price": 999,
+    "price": 199,
     "collectionId": "lucid-purple",
     "size": "M",
     "category": "tops",
@@ -213,7 +356,7 @@
     "id": "pt-002",
     "title": "Vintage Earth Brown Corduroy Trousers",
     "slug": "vintage-earth-brown-corduroy-trousers-pt002",
-    "price": 199,
+    "price": 149,
     "collectionId": "astral-blue",
     "size": "W32",
     "category": "jeans",
