@@ -1,5 +1,50 @@
 [
   {
+    "id": "magenta-pink-melange-knit-full-zip-fleece-jacket",
+    "title": "Magenta Pink Melange Knit Full-Zip Fleece Jacket",
+    "slug": "magenta-pink-melange-knit-full-zip-fleece-jacket",
+    "price": 399,
+    "collectionId": "lucid-purple",
+    "size": "M",
+    "category": "jacket",
+    "gender": "women",
+    "condition": "Superb",
+    "images": {
+      "main": "/product/magenta-pink-melange-knit-full-zip-fleece-jacket-main.webp",
+      "additional": []
+    }
+  },
+  {
+    "id": "iav-charcoal-knit-softshell-paneled-fleece-jacket",
+    "title": "IAV Charcoal Knit & Softshell Paneled Fleece Jacket",
+    "slug": "iav-charcoal-knit-softshell-paneled-fleece-jacket",
+    "price": 249,
+    "collectionId": "astral-blue",
+    "size": "L",
+    "category": "jacket",
+    "gender": "men",
+    "condition": "Good",
+    "images": {
+      "main": "/product/iav-charcoal-knit-softshell-paneled-fleece-jacket-main.webp",
+      "additional": []
+    }
+  },
+  {
+    "id": "sand-beige-hooded-two-way-utility-bomber-vest",
+    "title": "Sand Beige Hooded Two-Way Utility Bomber Vest",
+    "slug": "sand-beige-hooded-two-way-utility-bomber-vest",
+    "price": 199,
+    "collectionId": "afterglow-orange",
+    "size": "L",
+    "category": "jacket",
+    "gender": "women",
+    "condition": "Superb",
+    "images": {
+      "main": "/product/sand-beige-hooded-two-way-utility-bomber-vest-main.webp",
+      "additional": []
+    }
+  },
+  {
     "id": "warm-tan-faux-suede-cropped-trucker-jacket",
     "title": "Warm Tan Faux Suede Cropped Trucker Jacket",
     "slug": "warm-tan-faux-suede-cropped-trucker-jacket",
