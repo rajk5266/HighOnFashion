@@ -1,5 +1,185 @@
 [
   {
+    "id": "dark-olive-cotton-canvas-hooded-fishtail-utility-parka",
+    "title": "Dark Olive Cotton Canvas Hooded Fishtail Utility Parka",
+    "slug": "dark-olive-cotton-canvas-hooded-fishtail-utility-parka",
+    "price": 399,
+    "collectionId": "pulse-green",
+    "size": "XL",
+    "category": "jacket",
+    "gender": "women",
+    "condition": "Superb",
+    "images": {
+      "main": "https://static.highonfashion.in/product/dark-olive-cotton-canvas-hooded-fishtail-utility-parka-main.webp",
+      "additional": []
+    }
+  },
+  {
+    "id": "dark-indigo-rinse-longline-denim-trench-shacket",
+    "title": "Dark Indigo Rinse Longline Denim Trench Shacket",
+    "slug": "dark-indigo-rinse-longline-denim-trench-shacket",
+    "price": 199,
+    "collectionId": "astral-blue",
+    "size": "L",
+    "category": "jacket",
+    "gender": "women",
+    "condition": "Good",
+    "images": {
+      "main": "https://static.highonfashion.in/product/dark-indigo-rinse-longline-denim-trench-shacket-main.webp",
+      "additional": []
+    }
+  },
+  {
+    "id": "off-white-gold-embroidered-dot-cap-sleeve-tulip-hem-top",
+    "title": "Off-White Gold Embroidered Dot Cap-Sleeve Tulip-Hem Top",
+    "slug": "off-white-gold-embroidered-dot-cap-sleeve-tulip-hem-top",
+    "price": 149,
+    "collectionId": "afterglow-orange",
+    "size": "M",
+    "category": "tops",
+    "gender": "women",
+    "condition": "Superb",
+    "images": {
+      "main": "https://static.highonfashion.in/product/off-white-gold-embroidered-dot-cap-sleeve-tulip-hem-top-main.webp",
+      "additional": []
+    }
+  },
+  {
+    "id": "slate-grey-plush-sherpa-fleece-hooded-zip-up-jacket",
+    "title": "Slate Grey Plush Sherpa Fleece Hooded Zip-Up Jacket",
+    "slug": "slate-grey-plush-sherpa-fleece-hooded-zip-up-jacket",
+    "price": 299,
+    "collectionId": "astral-blue",
+    "size": "L",
+    "category": "jacket",
+    "gender": "women",
+    "condition": "Superb",
+    "images": {
+      "main": "https://static.highonfashion.in/product/slate-grey-plush-sherpa-fleece-hooded-zip-up-jacket-main.webp",
+      "additional": []
+    }
+  },
+  {
+    "id": "olive-green-plaid-lined-hooded-utility-parka-jacket",
+    "title": "Olive Green Plaid-Lined Hooded Utility Parka Jacket",
+    "slug": "olive-green-plaid-lined-hooded-utility-parka-jacket",
+    "price": 399,
+    "collectionId": "pulse-green",
+    "size": "L",
+    "category": "jacket",
+    "gender": "women",
+    "condition": "Superb",
+    "images": {
+      "main": "https://static.highonfashion.in/product/olive-green-plaid-lined-hooded-utility-parka-jacket-main.webp",
+      "additional": []
+    }
+  },
+  {
+    "id": "butter-yellow-cotton-v-neck-puff-sleeve-button-blouse",
+    "title": "Butter Yellow Cotton V-Neck Puff-Sleeve Button Blouse",
+    "slug": "butter-yellow-cotton-v-neck-puff-sleeve-button-blouse",
+    "price": 149,
+    "collectionId": "afterglow-orange",
+    "size": "XL",
+    "category": "tops",
+    "gender": "women",
+    "condition": "Superb",
+    "images": {
+      "main": "https://static.highonfashion.in/product/butter-yellow-cotton-v-neck-puff-sleeve-button-blouse-main.webp",
+      "additional": []
+    }
+  },
+  {
+    "id": "deep-teal-ribbed-knit-lettuce-trim-mock-neck-top",
+    "title": "Deep Teal Ribbed Knit Lettuce-Trim Mock-Neck Top",
+    "slug": "deep-teal-ribbed-knit-lettuce-trim-mock-neck-top",
+    "price": 99,
+    "collectionId": "pulse-green",
+    "size": "S",
+    "category": "tops",
+    "gender": "women",
+    "condition": "Superb",
+    "images": {
+      "main": "https://static.highonfashion.in/product/deep-teal-ribbed-knit-lettuce-trim-mock-neck-top-main.webp",
+      "additional": []
+    }
+  },
+  {
+    "id": "crisp-white-ribbed-knit-v-neck-t-shirt",
+    "title": "Crisp White Ribbed Knit V-Neck T-Shirt",
+    "slug": "crisp-white-ribbed-knit-v-neck-t-shirt",
+    "price": 99,
+    "collectionId": "astral-blue",
+    "size": "S",
+    "category": "tops",
+    "gender": "women",
+    "condition": "Superb",
+    "images": {
+      "main": "https://static.highonfashion.in/product/crisp-white-ribbed-knit-v-neck-t-shirt-main.webp",
+      "additional": []
+    }
+  },
+  {
+    "id": "slate-blue-geometric-smocked-neck-raglan-top",
+    "title": "Slate Blue Geometric Smocked-Neck Raglan Top",
+    "slug": "slate-blue-geometric-smocked-neck-raglan-top",
+    "price": 99,
+    "collectionId": "astral-blue",
+    "size": "XL",
+    "category": "tops",
+    "gender": "women",
+    "condition": "Good",
+    "images": {
+      "main": "https://static.highonfashion.in/product/slate-blue-geometric-smocked-neck-raglan-top-main.webp",
+      "additional": []
+    }
+  },
+  {
+    "id": "bershka-charcoal-grey-plaid-drawstring-cargo-trousers",
+    "title": "Bershka Charcoal Grey Plaid Drawstring Cargo Trousers",
+    "slug": "bershka-charcoal-grey-plaid-drawstring-cargo-trousers",
+    "price": 149,
+    "collectionId": "astral-blue",
+    "size": "XS",
+    "category": "trousers",
+    "gender": "unisex",
+    "condition": "Good",
+    "images": {
+      "main": "https://static.highonfashion.in/product/bershka-charcoal-grey-plaid-drawstring-cargo-trousers-main.webp",
+      "additional": []
+    }
+  },
+  {
+    "id": "black-boned-hook-and-eye-strapless-corset",
+    "title": "Black Boned Hook-and-Eye Strapless Corset",
+    "slug": "black-boned-hook-and-eye-strapless-corset",
+    "price": 99,
+    "collectionId": "lucid-purple",
+    "size": "S",
+    "category": "tops",
+    "gender": "women",
+    "condition": "Superb",
+    "images": {
+      "main": "https://static.highonfashion.in/product/black-boned-hook-and-eye-strapless-corset-main.webp",
+      "additional": []
+    }
+  },
+  {
+    "id": "cream-pastel-pink-polka-dot-split-neck-collared-blouse",
+    "title": "Cream & Pastel Pink Polka Dot Split-Neck Collared Blouse",
+    "slug": "cream-pastel-pink-polka-dot-split-neck-collared-blouse",
+    "price": 149,
+    "collectionId": "lucid-purple",
+    "size": "M",
+    "category": "tops",
+    "gender": "women",
+    "condition": "Superb",
+    "images": {
+      "main": "https://static.highonfashion.in/product/cream-pastel-pink-polka-dot-split-neck-collared-blouse-main.webp",
+      "additional": []
+    }
+  },
+  {
     "id": "magenta-pink-melange-knit-full-zip-fleece-jacket",
     "title": "Magenta Pink Melange Knit Full-Zip Fleece Jacket",
     "slug": "magenta-pink-melange-knit-full-zip-fleece-jacket",
@@ -51,7 +231,7 @@
     "price": 249,
     "collectionId": "afterglow-orange",
     "size": "M",
-    "category": "tops",
+    "category": "jacket",
     "gender": "women",
     "condition": "Good",
     "images": {

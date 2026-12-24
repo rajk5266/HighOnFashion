@@ -30,6 +30,10 @@
     background-color: #f5f1e8;
   }
 
+  [data-product-card].is-paginated-hidden {
+    display: none;
+  }
+
   
 
   .social-icon {

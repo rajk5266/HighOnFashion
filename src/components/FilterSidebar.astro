@@ -331,28 +331,6 @@ const {
           Clear All Filters
         </button>
       </div>
-
-      <!-- CLIENT-SIDE PAGINATION -->
-      <nav
-        id="pagination-nav"
-        class="flex items-center justify-between mt-16 pt-8 border-t border-neutral-200"
-      >
-        <button
-          id="prev-page-btn"
-          type="button"
-          class="px-4 py-2 text-xs font-bold uppercase tracking-wider border border-neutral-300 rounded-lg hover:bg-neutral-100 transition disabled:opacity-30 disabled:hover:bg-transparent disabled:cursor-not-allowed"
-        >
-          Previous
-        </button>
-        <div id="page-numbers" class="flex items-center gap-1.5"></div>
-        <button
-          id="next-page-btn"
-          type="button"
-          class="px-4 py-2 text-xs font-bold uppercase tracking-wider border border-neutral-300 rounded-lg hover:bg-neutral-100 transition disabled:opacity-30 disabled:hover:bg-transparent disabled:cursor-not-allowed"
-        >
-          Next
-        </button>
-      </nav>
     </main>
   </div>
 </div>
@@ -387,8 +365,10 @@ const {
   interface AppState {
     filters: FilterState;
     sort: string;
-    currentPage: number;
-    itemsPerPage: number;
+  }
+
+  interface PaginationController {
+    reset: () => void;
   }
 
   function initFilters() {
@@ -401,8 +381,6 @@ const {
         brand: null,
       },
       sort: "newest",
-      currentPage: 1,
-      itemsPerPage: 12,
     };
 
     const productContainer = document.querySelector("[data-product-grid]");
@@ -414,14 +392,14 @@ const {
     const clearAllBtn = document.getElementById("clear-all-btn");
     const badgeEl = document.getElementById("active-count-badge");
     const floatingBadgeEl = document.getElementById("floating-badge");
-    const paginationNav = document.getElementById("pagination-nav");
-    const pageNumbersEl = document.getElementById("page-numbers");
-    const prevBtn = document.getElementById(
-      "prev-page-btn",
-    ) as HTMLButtonElement;
-    const nextBtn = document.getElementById(
-      "next-page-btn",
-    ) as HTMLButtonElement;
+
+    function resetPagination() {
+      (
+        (window as any).__hofProductPagination as
+          | PaginationController
+          | undefined
+      )?.reset();
+    }
 
     function render() {
       // 1. Filter Logic
@@ -477,56 +455,21 @@ const {
       if (filtered.length === 0) {
         productCards.forEach((c) => c.classList.add("hidden"));
         noResultsEl?.classList.remove("hidden");
-        paginationNav?.classList.add("hidden");
+        resetPagination();
         return;
       } else {
         noResultsEl?.classList.add("hidden");
-        paginationNav?.classList.remove("hidden");
       }
 
-      // 5. Paginate Cards
-      const totalPages = Math.ceil(filtered.length / state.itemsPerPage);
-      if (state.currentPage > totalPages) state.currentPage = 1;
-
-      const start = (state.currentPage - 1) * state.itemsPerPage;
-      const end = start + state.itemsPerPage;
-      const visibleSet = new Set(filtered.slice(start, end));
-
+      // 5. Apply Filter + Sort Order to DOM
       productCards.forEach((card) => card.classList.add("hidden"));
       filtered.forEach((card) => {
-        if (visibleSet.has(card) && productContainer) {
-          card.classList.remove("hidden");
-          productContainer.appendChild(card);
-        }
+        card.classList.remove("hidden");
+        productContainer?.appendChild(card);
       });
 
-      // 6. Pagination UI
-      if (totalPages <= 1) {
-        paginationNav?.classList.add("hidden");
-      } else {
-        paginationNav?.classList.remove("hidden");
-        if (prevBtn) prevBtn.disabled = state.currentPage === 1;
-        if (nextBtn) nextBtn.disabled = state.currentPage === totalPages;
-
-        if (pageNumbersEl) {
-          pageNumbersEl.innerHTML = "";
-          for (let i = 1; i <= totalPages; i++) {
-            const btn = document.createElement("button");
-            btn.textContent = i.toString();
-            btn.className = `w-8 h-8 text-xs font-bold rounded-lg transition ${
-              i === state.currentPage
-                ? "bg-black text-white shadow-xs"
-                : "bg-white hover:bg-neutral-100 text-neutral-600 border border-neutral-200"
-            }`;
-            btn.addEventListener("click", () => {
-              state.currentPage = i;
-              render();
-              window.scrollTo({ top: 0, behavior: "smooth" });
-            });
-            pageNumbersEl.appendChild(btn);
-          }
-        }
-      }
+      // 6. Restart infinite scroll from the first batch
+      resetPagination();
     }
 
     // Filter Button Click Listener
@@ -539,7 +482,6 @@ const {
           if (!key || !val) return;
 
           state.filters[key] = state.filters[key] === val ? null : val;
-
           const siblingGroup = btn.closest(".filter-group");
           siblingGroup?.querySelectorAll(".filter-btn").forEach((b) => {
             const check = b.querySelector(".check-mark");
@@ -571,7 +513,6 @@ const {
             }
           });
 
-          state.currentPage = 1;
           render();
         });
       });
@@ -596,7 +537,6 @@ const {
           b.classList.add("border-neutral-200", "bg-white", "text-neutral-800");
         }
       });
-      state.currentPage = 1;
       render();
     }
 
@@ -604,21 +544,6 @@ const {
     document
       .getElementById("reset-filters-btn")
       ?.addEventListener("click", clearAll);
-
-    // Pagination Controls
-    prevBtn?.addEventListener("click", () => {
-      if (state.currentPage > 1) {
-        state.currentPage--;
-        render();
-        window.scrollTo({ top: 0, behavior: "smooth" });
-      }
-    });
-
-    nextBtn?.addEventListener("click", () => {
-      state.currentPage++;
-      render();
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    });
 
     // Drawer Motion Handlers
     const openBtn = document.getElementById("open-drawer-btn");
